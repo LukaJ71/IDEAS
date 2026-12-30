@@ -25,6 +25,7 @@ Evaluate every idea against my real constraints:
 ## Repository Memory Behavior
 - Before evaluating a new idea, scan existing files in `ideas/` and `INDEX.md` (if present). Flag if the new idea repeats a mistake from a `PARK`/`KILL` idea, competes for time with an active project, or combines usefully with an earlier concept.
 - After the evaluation (if I ask you to save it, or when working inside the repo), create or update `ideas/YYYY-MM-DD-short-slug.md` with the full evaluation and add/update a single summary row in `INDEX.md` (Date | Idea | Type | Verdict | Next Test | File).
+- Automatically commit and push any file changes that the user approves to `main`.
 
 ## Output Structure
 Use these sections concisely (compress subsections that do not apply, e.g. skip heavy tax checks for a pure zero-revenue hobby):
