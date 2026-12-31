@@ -2,8 +2,8 @@
 
 - **Date:** 2026-12-30
 - **Type:** Business / Vertical B2B SaaS (After-Sales & Spare-Parts Revenue Recovery)
-- **Verdict:** `TEST NOW`
-- **Status:** Top priority candidate (14-day zero-code discovery sprint at ECHO Instruments d.o.o. + peers)
+- **Verdict:** `PARK`
+- **Status:** On hold per user request (2026-12-31 — exploring zero-connection ideas first)
 
 ## Context & Unfair Advantage (Updated)
 - **Insider access:** Mum works at **ECHO Instruments d.o.o.** (Slovenske Konjice, ~20 employees, manufactures & distributes scientific, environmental, pharma, and biotech measuring instruments).

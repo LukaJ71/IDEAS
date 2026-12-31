@@ -2,12 +2,15 @@
 
 - **Date:** 2026-12-30
 - **Type:** Business / B2B DevTools & Compliance SaaS
-- **Verdict:** `TEST NOW`
-- **Status:** Strong secondary candidate (strongest pure-CS/cybersecurity scalability; potential overlap with hardware/instrument OEMs like ECHO Instruments d.o.o.)
+- **Verdict:** `REMODEL FIRST`
+- **Status:** Downgraded (2026-12-31 live competitor check — 13+ CRA tools already live)
 
 ## Context & Verified Regulatory Wave (as of Dec 2026)
 - The **EU Cyber Resilience Act (Regulation (EU) 2024/2847)** has **Article 14 vulnerability/incident reporting** live since **11 September 2026** (via ENISA's Single Reporting Platform, including for products already on the market).
 - **Full applicability hits on 11 December 2027** (less than 12 months away): machine-readable SBOM, vulnerability handling across the support period, 10-year technical documentation file, and conformity assessment / CE marking for commercial products with digital elements sold in the EU.
+
+## Live Competitor Update (2026-12-31)
+- **13+ dedicated CRA tools are already live**, including `CVD Portal` (€0 free / €99/mo), `CRA-Ready.io` (AI agent + GitHub + ENISA 24h/72h drafts), `Unicis` (€19/mo), `CRA-Portal.eu`, `CETome`, `sbomify`, and `Distr`. Without business connections or security credentials, winning CTO trust from scratch with a generic CRA GitHub app is brutal—needs a narrow stack wedge before reconsidering.
 
 ---
 

@@ -2,12 +2,15 @@
 
 - **Date:** 2026-12-30
 - **Type:** Business / B2B Micro-SaaS (Compliance Plugin)
-- **Verdict:** `REMODEL FIRST`
-- **Status:** Backlog candidate (requires picking 1 platform + checking incumbent plugin gaps)
+- **Verdict:** `PARK`
+- **Status:** Parked (2026-12-31 live competitor check)
 
 ## Context & Verified Regulatory Wave (as of Dec 2026)
 - Mandatory B2B structured e-invoicing is rolling out across Europe: Belgium, Croatia, and Poland mandates active in 2026–2027; France SMEs from **1 September 2027**; Germany phased issuing through 2027–2028; **Slovenia's ZIERDED Act** makes domestic B2B e-invoicing mandatory from **1 January 2028** (PDFs no longer qualify—must be structured XML such as e-SLOG 2.0 or EN 16931-compliant standards via certified providers/Peppol).
 - EU-wide cross-border B2B e-invoicing and digital reporting under **ViDA** (Directive (EU) 2025/516) take effect **1 July 2030**.
+
+## Live Competitor Update (2026-12-31)
+- Already heavily crowded—including free plugins and a strong Slovenian incumbent. `POP` (free WordPress/WooCommerce plugin for SdI/Peppol/KSeF/ZUGFeRD), `Verteco` (free Peppol plugins for WooCommerce/Shopify with a Slovenia page), `Germanized Pro`, and Slovenian incumbent `Space Invoices` (Shopify/WooCommerce/Stripe + UJP/bizBox/FINA/XRechnung) already cover this category well, leaving little room for a zero-connection founder.
 
 ---
 
