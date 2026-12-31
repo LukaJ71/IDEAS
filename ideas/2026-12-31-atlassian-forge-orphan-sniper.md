@@ -2,13 +2,17 @@
 
 - **Date:** 2026-12-31
 - **Type:** Business / B2B Marketplace Micro-SaaS (Atlassian Forge App Portfolio)
-- **Verdict:** `TEST NOW`
-- **Status:** Active #1 zero-connection candidate (7-day Marketplace sniper audit)
+- **Verdict:** `REMODEL FIRST`
+- **Status:** Downgraded to Benchmark #4 (2026-12-31 swarm census + Monte Carlo simulation exposed high stall risk & Q4 2026 Forge crowding)
 
 ## Context & Verified Marketplace Window (as of 31 Dec 2026)
 - **Atlassian Connect End of Support hits on 31 January 2027** (pure Connect apps have been frozen since March 2026, and Jira/Confluence admins have been seeing `LEGACY` warning banners since summer 2026). Hundreds of older apps were never migrated by small/inactive vendors.
 - **0% Marketplace revenue share up to $1,000,000:** Since 1 January 2026, Atlassian takes **0% revenue share** on eligible pure **Forge** apps until hitting **$1M lifetime revenue** (17% thereafter vs. 25% for Connect).
 - **Corporate per-seat pricing:** December 2026 Marketplace data (9,675 apps) shows typical Cloud apps charging **$0.70–$1.20/user/month** (top apps charge **$1.85–$4.40/user/month**). One 250-seat company at $1.00/user/month = **$250/month** from a single install; ~25 mid-size companies = **$6,000+/month** with zero cold calling.
+
+## Swarm & Simulation Audit Update (2026-12-31)
+- **Marketplace census reality (BigIdeasDB 8,800-app census & Maplesprint Oct–Dec 2026):** Median Cloud app has **3 installs** (29.4% have **0 installs**; 65.3% have **0 reviews**). **48.6%** of stranded Connect installs sit in unbuildable giants (Figma, Sentry, Miro, Google Chat, Clockify). **Jira permission/admin audits are flooded** by 6+ brand-new Q4 2026 Forge apps (`AuditSnap`, `AdminLedger`, `Access Auditor`, `User Access Review`), and **Comala Document Control is already on Forge**.
+- **2,000-run Monte Carlo result (early Slovenian `s.p.` burn trap):** Launching Global Day 1 forces full Slovenian *s.p.* + `atipični P` (~€586+/mo fixed floor) on first EU payout while installs are tiny → **44.9% stall rate**, median 24m profit only **€2,776** (P10 **-€7,212**), vs. **0.9% stall / €55,125 median profit** for local-first `#1 Posted Worker Vault`. Only reconsider if targeting a verified 100+ user workflow/Git-CI integration gap after running free beta first.
 
 ---
 
